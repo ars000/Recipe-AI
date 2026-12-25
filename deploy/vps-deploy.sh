@@ -5,6 +5,9 @@ set -euo pipefail
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 cd "$ROOT"
 
+export CI=true
+export NG_CLI_ANALYTICS=false
+
 echo "==> install dependencies"
 npm ci
 

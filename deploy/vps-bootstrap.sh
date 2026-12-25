@@ -61,6 +61,8 @@ if ! grep -q '^OPENROUTER_API_KEY=sk-' "$ENV_FILE" 2>/dev/null; then
 fi
 
 echo "==> npm install & build"
+export CI=true
+export NG_CLI_ANALYTICS=false
 npm ci
 npm run build
 
