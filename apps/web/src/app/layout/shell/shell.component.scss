@@ -133,6 +133,16 @@
   color: var(--text);
   text-decoration: none;
 
+  &__img {
+    display: block;
+    width: auto;
+    height: 2rem;
+
+    @include media("min", "lg") {
+      height: rem(36px);
+    }
+  }
+
   &__text {
     font-family: var(--font-display);
     font-size: rem(22px);
