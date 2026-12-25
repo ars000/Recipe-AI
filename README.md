@@ -93,7 +93,7 @@ sudo systemctl enable --now recipe-api
 ```bash
 cd /var/www/recipe-ai/app
 git pull origin main
-./deploy/vps-deploy.sh
+./deploy/vps-deploy.sh    # или: bash deploy/vps-deploy.sh
 sudo systemctl restart recipe-api
 ```
 
